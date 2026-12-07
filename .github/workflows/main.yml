@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o zombie-apocalypse-1.21.1.zip -x ".github/*"
+      - run: run: for f in *.zip; do unzip -o "$f" -x ".github/*"; done
       - uses: actions/setup-java@v4
         with:
           java-version: '21'
